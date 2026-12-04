@@ -1,5 +1,4 @@
-# Introduction-to-Optiperformer
-
+# Exp No: 3 Introduction-to-Optiperformer
 
 ## Aim
 Download and install OptiPerformer software on your computer and run a sample file.
@@ -36,8 +35,21 @@ The system is *instrumented* with:
    - Use the forward/reverse buttons in the lower left to step through iterations.  
    - Note changes in received power and BER display (eye diagram, Q factor, BER) with fiber length.
 ---
-## Result
+## DIAGRAM
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/a4002abc-75bf-4c12-95c4-e01f7c0c5149" />
 
 ---
+## TABULATION
+<img width="1280" height="687" alt="image" src="https://github.com/user-attachments/assets/43152d21-839f-46c8-9091-207018aee6ed" />
 
+---
+## GRAPH
+<img width="1600" height="1002" alt="image" src="https://github.com/user-attachments/assets/1f80b097-08a0-4cad-9d3f-8e75195a26c7" />
 
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/e2fc14d8-8e99-4522-8b31-b7bfc4a9e70e" />
+
+---
+## Result
+OptiPerformer software was downloaded, installed and a sample file is runned.
+
+---

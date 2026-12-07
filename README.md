@@ -40,7 +40,8 @@ The system is *instrumented* with:
 
 ---
 ## TABULATION
-<img width="1280" height="687" alt="image" src="https://github.com/user-attachments/assets/43152d21-839f-46c8-9091-207018aee6ed" />
+
+<img width="1280" height="768" alt="image" src="https://github.com/user-attachments/assets/024e1116-6b31-49c7-986c-8a983bff8f55" />
 
 ---
 ## GRAPH
